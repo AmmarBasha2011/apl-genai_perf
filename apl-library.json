@@ -1,0 +1,20 @@
+{
+  "name": "genai_perf",
+  "package": "genai-perf",
+  "version": "1.0.0",
+  "title": "مكتبة genai_perf للغة APL",
+  "description": "مكتبة genai_perf للغة APL. كلمات عربية للغة APL تلف حزمة genai_perf.",
+  "entry": "genai_perf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "genai-perf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "genai_perf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-genai_perf"
+}
